@@ -2,6 +2,17 @@
 
 All notable changes to `laravel-splade` will be documented in this file.
 
+## Unreleased (fork: ichie-benjamin/laravel-splade, l13-support)
+
+### Added
+
+* Laravel 13.x compatibility: `illuminate/contracts` now allows `^13.0`; dev
+  toolchain bumped (`orchestra/testbench` `^11.0`, `phpunit/phpunit` `^12.0`,
+  `nunomaduro/collision` `^9.0`) and CI matrix extended with L13 / testbench 11.
+
+> Maintained fork of the abandoned upstream package so downstream Laravel 13
+> projects can keep using Splade. Upstream stalled at L12 (1.4.21).
+
 ## 1.4.21 - 2025-02-23
 
 ### What's Changed
